@@ -129,7 +129,13 @@
     'git-repos': [
         'https://github.com/regaby/cl-odoo_19.git',
         'https://github.com/OCA/web.git oca/web',
-        'https://github.com/OCA/website.git oca/website'
+        'https://github.com/OCA/website.git oca/website',
+        'https://github.com/OCA/partner-contact.git oca/partner-contact',
+        'https://github.com/OCA/account-financial-tools.git oca/account-financial-tools',
+        'https://github.com/OCA/l10n-spain.git oca/l10n-spain',
+        'https://github.com/OCA/bank-payment.git oca/bank-payment',
+        'https://github.com/OCA/community-data-files.git oca/community-data-files',
+        'https://github.com/OCA/reporting-engine.git oca/reporting-engine'
     ],
 
     # list of images to use in the form 'name image-url'
